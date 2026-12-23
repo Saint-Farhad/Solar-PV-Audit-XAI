@@ -1,0 +1,7 @@
+Check,Regime,Test_R2,γ_SHAP (%/°C),CI_95
+"2-Feature (G, Tm) Only",1. P1: Raw AC_MEAN (Control),0.9493,-0.056,"[-0.092, -0.000]"
+"2-Feature (G, Tm) Only",2. P2: Raw AC_MEAN,-0.1765,-0.104,"[-0.185, -0.038]"
+"2-Feature (G, Tm) Only",3. P2: Full-Screened AC_MEAN,-1.5198,0.297,"[0.230, 0.349]"
+"2-Feature (G, Tm) Only",4. P2: Raw AC_MEDIAN,0.2788,0.378,"[0.164, 0.541]"
+"2-Feature (G, Tm) Only",5. P2: Curt-Screened AC_MEDIAN,0.2625,0.048,"[-0.002, 0.117]"
+"At or Below Training Tm P95 (Tm <=50.0°C, n=157/200)",3. P2: Full-Screened AC_MEAN,-0.8854,0.421,"[0.185, 0.561]"

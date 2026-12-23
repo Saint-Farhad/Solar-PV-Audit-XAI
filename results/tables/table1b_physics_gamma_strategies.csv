@@ -1,0 +1,13 @@
+Plant,Strategy,n_rows,n_days,gamma (%/°C),CI_95_Low,CI_95_High,Physics_R2
+Plant 1,1. Raw AC_MEAN,892,34,-0.53,-0.628,-0.448,0.9316
+Plant 1,2. Inverter-Screened AC_MEAN,866,34,-0.498,-0.563,-0.437,0.9447
+Plant 1,3. Robust AC_MEDIAN (Raw),892,34,-0.481,-0.542,-0.416,0.9453
+Plant 1,4. Curtailment-Screened AC_MEAN,892,34,-0.53,-0.628,-0.448,0.9316
+Plant 1,5. Both-Flags-Screened AC_MEAN,866,34,-0.498,-0.563,-0.437,0.9447
+Plant 1,6. Curtailment-Screened AC_MEDIAN,892,34,-0.481,-0.542,-0.416,0.9453
+Plant 2,1. Raw AC_MEAN,558,26,-1.309,-1.682,-0.837,-0.1223
+Plant 2,2. Inverter-Screened AC_MEAN,221,26,-0.855,-1.4,-0.203,0.0082
+Plant 2,3. Robust AC_MEDIAN (Raw),558,26,-0.476,-0.802,-0.181,0.4822
+Plant 2,4. Curtailment-Screened AC_MEAN,535,26,-1.353,-1.702,-0.922,-0.1598
+Plant 2,5. Both-Flags-Screened AC_MEAN,211,26,-0.78,-1.257,-0.277,0.571
+Plant 2,6. Curtailment-Screened AC_MEDIAN,535,26,-0.557,-0.754,-0.388,0.8004

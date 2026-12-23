@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+type: software
+message: "If you use this software or experimental pipeline, please cite it using the metadata below."
+title: "Solar-PV-Audit-XAI"
+authors:
+  - given-names: Farhad
+    family-names: Shafiee
+abstract: >-
+  Reproducible research pipeline for operational photovoltaic (PV) telemetry
+  auditing, diagnostic versus operational target design (AC_MEDIAN vs.
+  AC_MEAN), leakage-free 60-minute forecasting with feature ablation and
+  screening-regime analysis, and TreeSHAP thermal attribution auditing with
+  synthetic positive controls across two utility-scale PV plants (44 inverters,
+  34 days, 15-minute resolution).
+keywords:
+  - photovoltaic data auditing
+  - apparent thermal derating
+  - short-term solar forecasting
+  - sample-selection bias
+  - TreeSHAP
+license: MIT

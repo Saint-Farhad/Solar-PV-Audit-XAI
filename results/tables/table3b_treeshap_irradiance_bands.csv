@@ -1,0 +1,16 @@
+Regime,G_Band,n_rows,γ_SHAP(Tm),γ_SHAP(Tm+Ta)
+1. P1: Raw AC_MEAN (Control),0.40-0.60,134,0.144,0.128
+1. P1: Raw AC_MEAN (Control),0.60-0.80,78,-0.08,-0.098
+1. P1: Raw AC_MEAN (Control),> 0.80,44,-0.114,-0.243
+2. P2: Raw AC_MEAN,0.40-0.60,106,-0.193,-0.26
+2. P2: Raw AC_MEAN,0.60-0.80,58,-0.421,-0.068
+2. P2: Raw AC_MEAN,> 0.80,36,-0.831,-0.039
+3. P2: Full-Screened AC_MEAN,0.40-0.60,106,0.323,0.472
+3. P2: Full-Screened AC_MEAN,0.60-0.80,58,0.317,0.397
+3. P2: Full-Screened AC_MEAN,> 0.80,36,0.059,0.24
+4. P2: Raw AC_MEDIAN,0.40-0.60,106,-0.165,0.264
+4. P2: Raw AC_MEDIAN,0.60-0.80,58,0.082,0.666
+4. P2: Raw AC_MEDIAN,> 0.80,36,-0.475,0.176
+5. P2: Curt-Screened AC_MEDIAN,0.40-0.60,106,-0.042,0.38
+5. P2: Curt-Screened AC_MEDIAN,0.60-0.80,58,-0.345,-0.013
+5. P2: Curt-Screened AC_MEDIAN,> 0.80,36,-0.402,-0.024

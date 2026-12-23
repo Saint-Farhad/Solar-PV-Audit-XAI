@@ -1,0 +1,102 @@
+{
+  "note": "Checksums and byte sizes recorded during repository preparation (not during original research execution).",
+  "recorded_at_utc": "2026-12-23T21:07:26Z",
+  "file_count": 19,
+  "files": [
+    {
+      "path": "results/figures/fig1_forensic_eda.pdf",
+      "sha256": "fa6a444619f4cd79143002988b9faeba9d05c4ddd860abdae20e18367a309861",
+      "size_bytes": 99390
+    },
+    {
+      "path": "results/figures/fig1_forensic_eda.png",
+      "sha256": "9a20cda631c864a1fb3fd4738cbc1a7bb4ecb9a2885e7975c7949325ef271904",
+      "size_bytes": 1014382
+    },
+    {
+      "path": "results/figures/fig2_ablation_and_matrix.pdf",
+      "sha256": "a58b62c10b8a8a9fd1b56e76b1fe0ed8bf5f85d74cba5bc793ef53e5465640cd",
+      "size_bytes": 22408
+    },
+    {
+      "path": "results/figures/fig2_ablation_and_matrix.png",
+      "sha256": "b3570ed2f572e3fe90d38572a33312e0bc95a7ff22ec9de76195fc73b1d871c0",
+      "size_bytes": 281781
+    },
+    {
+      "path": "results/figures/fig3_treeshap_physics_audit.pdf",
+      "sha256": "b1a477b301bc2d2fa7a5d357dbffe08ec5add694b5df7d81c96f0d4b5e5c8fb8",
+      "size_bytes": 66189
+    },
+    {
+      "path": "results/figures/fig3_treeshap_physics_audit.png",
+      "sha256": "d391aa7c5f712adedee8bedb409302b7a17d80accd12ee5cb46d08d246c098d9",
+      "size_bytes": 992268
+    },
+    {
+      "path": "results/figures/fig4_synthetic_positive_control.pdf",
+      "sha256": "91ef1b2968494e5a7c0468141b4957f0e4ac3386f452f4b06b436dac31aa876d",
+      "size_bytes": 26295
+    },
+    {
+      "path": "results/figures/fig4_synthetic_positive_control.png",
+      "sha256": "8dbb4c73f60affb6da291403c8afe895472743f2e49420d93a5af081c0216a3b",
+      "size_bytes": 180074
+    },
+    {
+      "path": "results/requirements.txt",
+      "sha256": "32c22883138aa43ff625869d418df9e1323597085a1a282fa49d45aa3d99aaf7",
+      "size_bytes": 149
+    },
+    {
+      "path": "results/results_manifest.json",
+      "sha256": "5e04171b3139798150e78a757d46858288863aa4b1368432b60b4865ef5e02cd",
+      "size_bytes": 3083
+    },
+    {
+      "path": "results/tables/table1a_forensic_audit.csv",
+      "sha256": "0643d603e1c95787a9162825f6025d61a7258228d0188c94bd9a2e4c6106a662",
+      "size_bytes": 305
+    },
+    {
+      "path": "results/tables/table1b_physics_gamma_strategies.csv",
+      "sha256": "3e0a2559c2befae55fada67c0d52498e817e4556e5486ac68fea848b26dc99c8",
+      "size_bytes": 934
+    },
+    {
+      "path": "results/tables/table1c_gamma_threshold_sensitivity.csv",
+      "sha256": "0a9e6669dc980a6e3490488d531ada5003a5c59a11441d3b9530b46c7572d58b",
+      "size_bytes": 872
+    },
+    {
+      "path": "results/tables/table2a_feature_ablation_60min.csv",
+      "sha256": "e3f33a7f908d1250cf3b48b3312e19797d50ae1675b12416010fb99eb7e37532",
+      "size_bytes": 2712
+    },
+    {
+      "path": "results/tables/table2b_plant2_3x2_matrix.csv",
+      "sha256": "ff6ed7026eee993e6894956aedee1ca5286d290cf287ea3541243cef3df794d1",
+      "size_bytes": 4420
+    },
+    {
+      "path": "results/tables/table3a_treeshap_physics_audit.csv",
+      "sha256": "3963fa3a49eea4bd4c6c773c787478373389d38c0205e333c4d1ef48729513ea",
+      "size_bytes": 1293
+    },
+    {
+      "path": "results/tables/table3b_treeshap_irradiance_bands.csv",
+      "sha256": "fc44861bf4b29ce340810366f7f963c2407321f6c92c161a5d43570515a62a4e",
+      "size_bytes": 829
+    },
+    {
+      "path": "results/tables/table3c_synthetic_positive_control.csv",
+      "sha256": "56236ce5ff7271dae240a801c5cd8be418af2b9f08376ab35e68a292d2e6bdc9",
+      "size_bytes": 621
+    },
+    {
+      "path": "results/tables/table3d_secondary_checks.csv",
+      "sha256": "37240af71c8b11449057e0c636d5b68b6c4cfcf326914dcbfc7f5c9d77d12ec3",
+      "size_bytes": 579
+    }
+  ]
+}

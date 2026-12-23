@@ -1,0 +1,13 @@
+G_thresh,Strategy,n_rows,gamma (%/°C),CI_95,Physics_R2
+> 0.30,Raw AC_MEAN,717,-1.429,"[-1.753, -1.045]",0.0823
+> 0.30,Inverter-Screened AC_MEAN,367,-0.934,"[-1.399, -0.441]",0.3454
+> 0.30,Robust AC_MEDIAN (Raw),717,-0.572,"[-0.840, -0.338]",0.6264
+> 0.30,Curtailment-Screened AC_MEDIAN,691,-0.598,"[-0.762, -0.451]",0.8778
+> 0.40,Raw AC_MEAN,558,-1.309,"[-1.682, -0.837]",-0.1223
+> 0.40,Inverter-Screened AC_MEAN,221,-0.855,"[-1.400, -0.203]",0.0082
+> 0.40,Robust AC_MEDIAN (Raw),558,-0.476,"[-0.802, -0.181]",0.4822
+> 0.40,Curtailment-Screened AC_MEDIAN,535,-0.557,"[-0.754, -0.388]",0.8004
+> 0.50,Raw AC_MEAN,430,-1.024,"[-1.487, -0.345]",-0.0937
+> 0.50,Inverter-Screened AC_MEAN,114,-0.677,"[-1.329, 0.556]",-0.19
+> 0.50,Robust AC_MEDIAN (Raw),430,-0.313,"[-0.698, 0.124]",0.3444
+> 0.50,Curtailment-Screened AC_MEDIAN,410,-0.478,"[-0.703, -0.268]",0.6788

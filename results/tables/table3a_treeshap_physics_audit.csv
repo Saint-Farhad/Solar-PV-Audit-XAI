@@ -1,0 +1,11 @@
+Regime,SHAP_Method,Test_R2,Test_nRMSE%,Mean|φ_Ta|_kW,Mean|φ_Tm|_kW,γ_SHAP(Tm),CI_95(Tm),γ_SHAP(Tm+Ta),CI_95(Tm+Ta)
+1. P1: Raw AC_MEAN (Control),interventional,0.9452,5.23,4.38,5.54,0.004,"[-0.031, 0.049]",-0.042,"[-0.078, 0.007]"
+1. P1: Raw AC_MEAN (Control),tree_path_dependent,0.9452,5.23,4.19,7.73,0.018,"[-0.026, 0.070]",-0.024,"[-0.068, 0.030]"
+2. P2: Raw AC_MEAN,interventional,-0.0874,28.65,28.45,23.68,-0.39,"[-0.451, -0.251]",-0.151,"[-0.451, 0.129]"
+2. P2: Raw AC_MEAN,tree_path_dependent,-0.0874,28.65,24.41,15.02,-0.333,"[-0.382, -0.215]",-0.107,"[-0.380, 0.165]"
+3. P2: Full-Screened AC_MEAN,interventional,-1.4639,43.13,6.88,10.49,0.266,"[0.198, 0.306]",0.398,"[0.191, 0.457]"
+3. P2: Full-Screened AC_MEAN,tree_path_dependent,-1.4639,43.13,7.35,10.98,0.262,"[0.195, 0.298]",0.398,"[0.192, 0.455]"
+4. P2: Raw AC_MEDIAN,interventional,0.2989,26.07,29.48,25.41,-0.154,"[-0.243, 0.019]",0.378,"[0.217, 0.576]"
+4. P2: Raw AC_MEDIAN,tree_path_dependent,0.2989,26.07,25.19,22.43,0.004,"[-0.074, 0.178]",0.557,"[0.410, 0.741]"
+5. P2: Curt-Screened AC_MEDIAN,interventional,0.3043,25.98,20.42,13.65,-0.232,"[-0.292, -0.090]",0.151,"[0.044, 0.251]"
+5. P2: Curt-Screened AC_MEDIAN,tree_path_dependent,0.3043,25.98,17.83,13.42,-0.206,"[-0.270, -0.078]",0.142,"[0.039, 0.247]"
