@@ -23,7 +23,7 @@
 
 - [Overview](#overview)
 - [Principal Contributions](#principal-contributions)
-- [Verified Headline Results](#verified-headline-results)
+- [Key Experimental Results](#key-experimental-results)
 - [Research Workflow](#research-workflow)
 - [Original Research Figures](#original-research-figures)
 - [Quick Start](#quick-start)
@@ -51,16 +51,16 @@ Utility-scale photovoltaic (PV) telemetry frequently exhibits partial-fleet inve
 
 ---
 
-## Verified Headline Results
+## Key Experimental Results
 
-| Domain | Verified Finding | Evidence |
+| Domain | Key Finding | Evidence |
 | :--- | :--- | :--- |
-| **Telemetry Coverage** | Complete-fleet ($n = 22$) coverage is **93.66%** (Plant 1; 2.9% high-irradiance outage flags) vs. **72.15%** (Plant 2; 60.4% outage flags and 4.12% curtailment-like flags) across 34 days. | [`table1a_forensic_audit.csv`](results/tables/table1a_forensic_audit.csv) |
-| **Apparent Thermal Audit** | On Plant 2 ($G > 0.40$), raw `AC_MEAN` yields apparent $\gamma = \mathbf{-1.309\%/^\circ\text{C}}$ ($R^2 = \mathbf{-0.1223}$); pairing `AC_MEDIAN` with curtailment-like screening yields $\gamma = \mathbf{-0.557\%/^\circ\text{C}}$ ($R^2 = \mathbf{0.8004}$). Paired daily block bootstrap confirms significant shifts from Plant 2 raw `AC_MEAN` to both `AC_MEDIAN` variants ($p < 0.001$; mean differences $-0.839$ and $-0.754\%/^\circ\text{C}$). | [`table1b_physics_gamma_strategies.csv`](results/tables/table1b_physics_gamma_strategies.csv), [`results_manifest.json`](results/results_manifest.json) |
-| **Screening Selection Bias** | Aggressive inverter-level screening on Plant 2 removes 60.4% of high-irradiance intervals and reduces `AC_MEDIAN` fit to $R^2 = \mathbf{0.1255}$ (empirical $p < 0.001$ vs. size-matched random subsets). | [`results_manifest.json`](results/results_manifest.json) |
+| **Telemetry Coverage** | Complete-fleet (n = 22) coverage is **93.66%** (Plant 1; 2.9% high-irradiance G > 0.40 kW/m² outage flags) vs. **72.15%** (Plant 2; 60.4% outage flags and 4.12% curtailment-like flags) across 34 days. | [`table1a_forensic_audit.csv`](results/tables/table1a_forensic_audit.csv) |
+| **Apparent Thermal Audit** | On Plant 2 (G > 0.40 kW/m²), raw `AC_MEAN` yields apparent γ = **−1.309 %/°C** (R² = **−0.1223**); pairing `AC_MEDIAN` with curtailment-like screening yields γ = **−0.557 %/°C** (R² = **0.8004**). Paired daily block bootstrap confirms significant shifts from Plant 2 raw `AC_MEAN` to both `AC_MEDIAN` variants (p < 0.001; mean differences **−0.839 %/°C** and **−0.754 %/°C**). | [`table1b_physics_gamma_strategies.csv`](results/tables/table1b_physics_gamma_strategies.csv), [`results_manifest.json`](results/results_manifest.json) |
+| **Screening Selection Bias** | Aggressive inverter-level screening on Plant 2 removes 60.4% of high-irradiance (G > 0.40 kW/m²) intervals and reduces `AC_MEDIAN` fit to R² = **0.1255** (empirical p < 0.001 vs. size-matched random subsets). | [`results_manifest.json`](results/results_manifest.json) |
 | **60-Min Feature Ablation** | On Plant 1, the `F2` feature bundle yields **28.130%** nRMSE (**+16.048%** skill over Smart Persistence) with Ridge; on Plant 2 (`Raw→Raw`), Ridge `F3` reaches **+18.046%** skill. | [`table2a_feature_ablation_60min.csv`](results/tables/table2a_feature_ablation_60min.csv) |
-| **Screening vs. Operational Forecast** | On Plant 2 Raw Test ($n = 453$), training LightGBM `F3` on Full-Screened data ($n = 297$) degrades nRMSE from **37.124%** to **43.546%** and loses demonstrable skill over Smart Persistence (HLN-DM $p = \mathbf{0.5574}$; non-significance does not imply statistical equivalence). | [`table2b_plant2_3x2_matrix.csv`](results/tables/table2b_plant2_3x2_matrix.csv) |
-| **TreeSHAP & Synthetic Control** | On Plant 1 Nowcast-F0 ($R^2 = \mathbf{0.9452}$), combined interventional thermal TreeSHAP slope is $\mathbf{-0.042\%/^\circ\text{C}}$. The synthetic positive control exhibits a **+0.156%/°C** zero-slope bias and **1.059** recovery slope. | [`table3a_treeshap_physics_audit.csv`](results/tables/table3a_treeshap_physics_audit.csv), [`table3c_synthetic_positive_control.csv`](results/tables/table3c_synthetic_positive_control.csv) |
+| **Screening vs. Operational Forecast** | On Plant 2 Raw Test (n = 453), training LightGBM `F3` on Full-Screened data (n = 297) degrades nRMSE from **37.124%** to **43.546%** and loses demonstrable skill over Smart Persistence (HLN-DM p = **0.5574**; non-significance does not imply statistical equivalence). | [`table2b_plant2_3x2_matrix.csv`](results/tables/table2b_plant2_3x2_matrix.csv) |
+| **TreeSHAP & Synthetic Control** | On Plant 1 Nowcast-F0 (R² = **0.9452**), combined interventional thermal TreeSHAP slope is **−0.042 %/°C**. The synthetic positive control exhibits a **+0.156 %/°C** zero-slope bias (γ_true = 0.0 %/°C) and a **1.059** recovery slope. | [`table3a_treeshap_physics_audit.csv`](results/tables/table3a_treeshap_physics_audit.csv), [`table3c_synthetic_positive_control.csv`](results/tables/table3c_synthetic_positive_control.csv) |
 
 ---
 
@@ -72,21 +72,23 @@ Utility-scale photovoltaic (PV) telemetry frequently exhibits partial-fleet inve
 
 ## Original Research Figures
 
+Historical figure labels such as 'Healthy Control' and 'Fault-Prone' describe observed telemetry regimes rather than independently verified equipment health or fault diagnoses.
+
 ### Figure 1 — Forensic Telemetry Auditing & Fleet Coverage
 ![Four-panel operational data diagnostics comparing Plant 1 and Plant 2 irradiance-power scatter with outage and curtailment-like flags, hourly fault concentration, and daily complete-fleet coverage](results/figures/fig1_forensic_eda.png)
-*Figure 1 ([PDF](results/figures/fig1_forensic_eda.pdf)): Operational data diagnostics: (a–b) irradiance vs. mean AC power with inverter-outage and curtailment-like flags, (c) hourly fault concentration ($G > 0.30\text{ kW/m}^2$), and (d) daily complete-fleet coverage across the 34-day span.*
+*Figure 1 ([PDF](results/figures/fig1_forensic_eda.pdf)): Operational data diagnostics: (a–b) irradiance vs. mean AC power with inverter-outage and curtailment-like flags, (c) hourly fault concentration (G > 0.30 kW/m²), and (d) daily complete-fleet coverage across the 34-day span.*
 
 ### Figure 2 — 60-Minute Forecast Ablation & Training-Regime Matrix
 ![Two-panel forecasting figure showing F0 to F3 feature ablation nRMSE against Smart Persistence on the left and the Plant 2 3x2 training-evaluation regime matrix for LightGBM F3 on the right](results/figures/fig2_ablation_and_matrix.png)
-*Figure 2 ([PDF](results/figures/fig2_ablation_and_matrix.pdf)): Leakage-free 60-minute ($h = 4$) operational forecasting: (a) `F0`–`F3` feature ablation vs. Smart Persistence, and (b) Plant 2 3×2 training/evaluation regime matrix for LightGBM `F3`.*
+*Figure 2 ([PDF](results/figures/fig2_ablation_and_matrix.pdf)): Leakage-free 60-minute (h = 4) operational forecasting: (a) F0–F3 feature ablation vs. Smart Persistence, and (b) Plant 2 3×2 training/evaluation regime matrix for LightGBM F3.*
 
 ### Figure 3 — TreeSHAP Physical Attribution Audit (Nowcast-F0)
 ![Four-panel TreeSHAP thermal audit showing normalized thermal SHAP versus module temperature, estimated apparent gamma SHAP with 95 percent day-block confidence intervals, and pairwise irradiance-temperature interactions](results/figures/fig3_treeshap_physics_audit.png)
-*Figure 3 ([PDF](results/figures/fig3_treeshap_physics_audit.pdf)): TreeSHAP thermal audit on Nowcast-F0 ($G > 0.40\text{ kW/m}^2$): (a–b) interventional thermal attribution and $\hat{\gamma}_{\text{SHAP}}$ with 95% day-block CIs, and (c–d) supplementary `tree_path_dependent` pairwise interaction $2\Phi(G, T_m)$.*
+*Figure 3 ([PDF](results/figures/fig3_treeshap_physics_audit.pdf)): TreeSHAP thermal audit on Nowcast-F0 (G > 0.40 kW/m²): (a–b) interventional thermal attribution and γ̂_SHAP with 95% day-block CIs, and (c–d) supplementary tree_path_dependent pairwise interaction 2Φ(G, Tₘ).*
 
 ### Figure 4 — Synthetic Positive Control vs. Real Field Attribution
 ![Plot comparing recovered thermal SHAP slopes on synthetic positive controls at true gamma 0.0, -0.4, and -0.8 percent per degree Celsius against the ideal 1-to-1 line and real Plant 1 field attribution](results/figures/fig4_synthetic_positive_control.png)
-*Figure 4 ([PDF](results/figures/fig4_synthetic_positive_control.pdf)): Synthetic positive control on real Plant 1 features ($G, T_m, T_a$) across $\gamma_{\text{true}} \in \{0.0, -0.4, -0.8\}\%/^\circ\text{C}$ compared against real Plant 1 field attribution.*
+*Figure 4 ([PDF](results/figures/fig4_synthetic_positive_control.pdf)): Synthetic positive control on real Plant 1 features (G, Tₘ, Tₐ) across γ_true ∈ {0.0, −0.4, −0.8} %/°C compared against real Plant 1 field attribution.*
 
 ---
 
@@ -112,7 +114,7 @@ Solar-PV-Audit-XAI/
 ├── README.md                          # Project overview, verified results, and figures
 ├── LICENSE                            # MIT License (author's original software code)
 ├── CITATION.cff                       # Citation metadata (CFF 1.2.0)
-├── .gitignore                         # Excludes data/, /paper/, checkpoints, caches, and env files
+├── .gitignore                         # Excludes raw/processed datasets, manuscripts, caches, and environment files
 ├── requirements.txt                   # Pinned runtime package versions (Python 3.13.9)
 ├── requirements-dev.txt               # Runtime + Jupyter execution tooling
 ├── data/
